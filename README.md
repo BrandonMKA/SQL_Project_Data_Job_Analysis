@@ -1,4 +1,6 @@
-# Introduction
+# SQL Data Engineering Job Analysis
+
+## Introduction
 Dive into the data job market! Focusing on data engineering roles, this project
 explores top-paying jobs, in-demand skills, and where high demand meets high 
 salry in data engineering.
@@ -10,11 +12,11 @@ This project was inspired by a desire to better navigate the data engineering jo
 
 Data hails from [SQL Course](https://lukebarousse.com/sql).
 
-### The quesitons I wanted to asnwer through my SQL queries were:
+### Questions explored through SQL
 
 1. What are the top-paying data engineering jobs?
 2. What skills are required for these top-paying jobs?
-3. What skills are most in demand for data analysts?
+3. What skills are most in demand for data engineers?
 4. Which skills are associated with higher salaries?
 5. What are the most optimal skills to learn?
 
@@ -54,7 +56,7 @@ ORDER BY
     salary_year_avg DESC
 LIMIT 10
 ```
-Here's the breakdown of the top data analyst jobs in 2023:
+Here's the breakdown of the top data engineering jobs in 2023:
 - **Wide Salary Range:** Top 10 paying data engineering roles span from $300,000 to $525,000, indicating significant salary potential in the field.
 - **Diverse Employers:** Companies like Durlston Partners, Netflix and TD Bank are among those offering high salaries, showing a broad interest across different industries.
 
@@ -133,6 +135,10 @@ Here's a breakdown of the most demanded skills for Data Engineers is 2023:
 | AWS     | 9,208        |
 | Azure   | 7,406        |
 | Spark   | 7,103        |
+
+![Top five skills by historical demand count: SQL 15,169; Python 14,916; AWS 9,208; Azure 7,406; Spark 7,103](assets/skill-demand.svg)
+
+*Historical analysis of the 2023 course dataset, restricted to remote or New York, NY data engineering postings. Counts reflect the documented query, not current hiring demand.*
 
 ### 4. Skills with Higher Salaries
 To determine which skills are most closely associated with higher salaries, I analyzed the average yearly salary for Data Engineer roles that list specific skill requirements. This query focuses on positions with disclosed salary information, in the New York area or is remote, and identifies the top 25 skills ranked by average salary. The results offer insight into which skills may provide the greatest financial return, guiding job seekers on which areas to invest their time and effort.
